@@ -358,16 +358,16 @@
   "stop": 195.18,
   "entry_adj": 216.81,
   "peak_adj": 216.81,
-  "trail_stop": 198.13,
-  "eff_stop": 198.13,
+  "trail_stop": 198.32,
+  "eff_stop": 198.32,
   "peak": 206.0,
-  "last": 199.0,
-  "ret": -3.4,
-  "days": 4,
+  "last": 199.5,
+  "ret": -3.16,
+  "days": 5,
   "status": "active",
   "score": 75,
   "risk": 5.25,
-  "ma20": 194.57
+  "ma20": 195.22
  },
  "1216.TW": {
   "code": "1216",
@@ -2702,16 +2702,16 @@
   "entry": 235.0,
   "stop": 224.13,
   "entry_adj": 250.05,
-  "peak_adj": 264.94,
-  "trail_stop": 235.98,
-  "eff_stop": 235.98,
-  "peak": 249.0,
-  "last": 249.0,
-  "ret": 5.96,
-  "days": 1,
+  "peak_adj": 281.97,
+  "trail_stop": 242.43,
+  "eff_stop": 242.43,
+  "peak": 265.0,
+  "last": 265.0,
+  "ret": 12.77,
+  "days": 2,
   "status": "active",
   "score": 74,
   "risk": 4.63,
-  "ma20": 224.92
+  "ma20": 227.45
  }
 }
