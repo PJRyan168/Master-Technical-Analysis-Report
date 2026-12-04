@@ -361,13 +361,13 @@
   "trail_stop": 198.47,
   "eff_stop": 198.47,
   "peak": 206.0,
-  "last": 199.0,
-  "ret": -3.4,
-  "days": 6,
+  "last": 199.5,
+  "ret": -3.16,
+  "days": 7,
   "status": "active",
   "score": 75,
   "risk": 5.25,
-  "ma20": 196.0
+  "ma20": 195.22
  },
  "1216.TW": {
   "code": "1216",
@@ -2706,13 +2706,13 @@
   "trail_stop": 245.22,
   "eff_stop": 245.22,
   "peak": 265.0,
-  "last": 255.0,
-  "ret": 8.51,
-  "days": 3,
+  "last": 265.0,
+  "ret": 12.77,
+  "days": 4,
   "status": "active",
   "score": 74,
   "risk": 4.63,
-  "ma20": 229.55
+  "ma20": 227.45
  },
  "2548.TW": {
   "code": "2548",
@@ -2727,11 +2727,12 @@
   "trail_stop": 94.19,
   "eff_stop": 94.19,
   "peak": 98.1,
-  "last": 98.1,
-  "ret": 0.0,
-  "days": 0,
+  "last": 96.1,
+  "ret": -2.03,
+  "days": 1,
   "status": "active",
   "score": 89,
-  "risk": 3.98
+  "risk": 3.98,
+  "ma20": 93.24
  }
 }
