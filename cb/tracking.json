@@ -1700,5 +1700,25 @@
   "exit": 19.4,
   "exit_reason": "跌破移動停損(EMA8)",
   "max_ret": 0.0
+ },
+ "2548.TW": {
+  "code": "2548",
+  "name": "華固",
+  "_tk": "2548.TW",
+  "signal": "S1糾結突破",
+  "entry_date": "2026-12-04",
+  "entry": 98.1,
+  "stop": 94.19,
+  "entry_adj": 104.95,
+  "peak_adj": 104.95,
+  "trail_stop": 94.19,
+  "eff_stop": 94.19,
+  "peak": 98.1,
+  "last": 98.1,
+  "ret": 0.0,
+  "days": 0,
+  "status": "active",
+  "score": 89,
+  "risk": 3.98
  }
 }
