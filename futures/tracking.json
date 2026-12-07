@@ -358,16 +358,16 @@
   "stop": 195.18,
   "entry_adj": 216.81,
   "peak_adj": 216.81,
-  "trail_stop": 198.47,
-  "eff_stop": 198.47,
+  "trail_stop": 198.48,
+  "eff_stop": 198.48,
   "peak": 206.0,
-  "last": 199.5,
-  "ret": -3.16,
-  "days": 7,
+  "last": 198.5,
+  "ret": -3.64,
+  "days": 8,
   "status": "active",
   "score": 75,
   "risk": 5.25,
-  "ma20": 195.22
+  "ma20": 196.68
  },
  "1216.TW": {
   "code": "1216",
@@ -2703,16 +2703,16 @@
   "stop": 224.13,
   "entry_adj": 250.05,
   "peak_adj": 281.97,
-  "trail_stop": 245.22,
-  "eff_stop": 245.22,
+  "trail_stop": 246.17,
+  "eff_stop": 246.17,
   "peak": 265.0,
-  "last": 265.0,
-  "ret": 12.77,
-  "days": 4,
+  "last": 249.5,
+  "ret": 6.17,
+  "days": 5,
   "status": "active",
   "score": 74,
   "risk": 4.63,
-  "ma20": 227.45
+  "ma20": 231.22
  },
  "2548.TW": {
   "code": "2548",
@@ -2724,15 +2724,15 @@
   "stop": 94.19,
   "entry_adj": 104.95,
   "peak_adj": 104.95,
-  "trail_stop": 94.19,
-  "eff_stop": 94.19,
+  "trail_stop": 95.63,
+  "eff_stop": 95.63,
   "peak": 98.1,
-  "last": 96.1,
-  "ret": -2.03,
-  "days": 1,
+  "last": 97.7,
+  "ret": -0.4,
+  "days": 2,
   "status": "active",
   "score": 89,
   "risk": 3.98,
-  "ma20": 93.24
+  "ma20": 93.86
  }
 }
