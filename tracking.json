@@ -301,15 +301,16 @@
   "stop": 369.91,
   "entry_adj": 414.08,
   "peak_adj": 414.08,
-  "trail_stop": 369.91,
-  "eff_stop": 369.91,
+  "trail_stop": 383.88,
+  "eff_stop": 383.88,
   "peak": 396.0,
-  "last": 396.0,
-  "ret": 0.0,
-  "days": 0,
+  "last": 389.0,
+  "ret": -1.77,
+  "days": 1,
   "status": "active",
   "score": 73,
-  "risk": 6.59
+  "risk": 6.59,
+  "ma20": 378.67
  },
  "2603.TW": {
   "code": "2603",
@@ -369,13 +370,13 @@
   "trail_stop": 49.02,
   "eff_stop": 49.02,
   "peak": 50.7,
-  "last": 49.95,
-  "ret": -0.69,
-  "days": 6,
+  "last": 50.7,
+  "ret": 0.8,
+  "days": 7,
   "status": "active",
   "score": 70,
   "risk": 14.05,
-  "ma20": 44.93
+  "ma20": 44.3
  },
  "1216.TW": {
   "code": "1216",
@@ -697,11 +698,11 @@
   "peak": 90.1,
   "last": 90.1,
   "ret": -0.0,
-  "days": 1,
+  "days": 2,
   "status": "active",
   "score": 70,
   "risk": 4.37,
-  "ma20": 83.53
+  "ma20": 83.3
  },
  "2618.TW": {
   "code": "2618",
@@ -1705,25 +1706,20 @@
   "name": "中鼎",
   "_tk": "9933.TW",
   "signal": "S2順勢回踩",
-  "entry_date": "2026-12-10",
+  "entry_date": "2026-12-12",
   "entry": 62.5,
   "stop": 58.1,
   "entry_adj": 63.73,
   "peak_adj": 63.73,
-  "trail_stop": 59.48,
-  "eff_stop": 59.48,
+  "trail_stop": 58.1,
+  "eff_stop": 58.1,
   "peak": 62.5,
-  "last": 57.7,
-  "ret": -7.68,
-  "days": 1,
-  "status": "stopped",
+  "last": 62.5,
+  "ret": 0.0,
+  "days": 0,
+  "status": "active",
   "score": 79,
-  "risk": 7.05,
-  "ma20": 57.01,
-  "exit_date": "2026-12-11",
-  "exit": 57.7,
-  "exit_reason": "跌破移動停損(EMA8)",
-  "max_ret": 0.0
+  "risk": 7.05
  },
  "2606.TW": {
   "code": "2606",
@@ -1878,13 +1874,13 @@
   "trail_stop": 199.6,
   "eff_stop": 199.6,
   "peak": 206.0,
-  "last": 200.0,
-  "ret": -2.91,
-  "days": 12,
+  "last": 203.0,
+  "ret": -1.46,
+  "days": 13,
   "status": "active",
   "score": 75,
   "risk": 5.25,
-  "ma20": 198.65
+  "ma20": 198.4
  },
  "1455.TW": {
   "code": "1455",
@@ -3350,13 +3346,13 @@
   "trail_stop": 328.42,
   "eff_stop": 328.42,
   "peak": 341.0,
-  "last": 341.0,
-  "ret": 6.23,
-  "days": 6,
+  "last": 340.5,
+  "ret": 6.07,
+  "days": 7,
   "status": "active",
   "score": 77,
   "risk": 6.23,
-  "ma20": 305.78
+  "ma20": 302.98
  },
  "2905.TW": {
   "code": "2905",
@@ -5002,11 +4998,11 @@
   "peak": 124.5,
   "last": 124.5,
   "ret": 12.67,
-  "days": 10,
+  "days": 11,
   "status": "active",
   "score": 70,
   "risk": 1.36,
-  "ma20": 113.47
+  "ma20": 112.72
  },
  "6885.TW": {
   "code": "6885",
@@ -5373,11 +5369,11 @@
   "peak": 183.0,
   "last": 183.0,
   "ret": 3.68,
-  "days": 4,
+  "days": 5,
   "status": "active",
   "score": 70,
   "risk": 1.39,
-  "ma20": 174.8
+  "ma20": 174.1
  },
  "2530.TW": {
   "code": "2530",
@@ -7792,13 +7788,13 @@
   "trail_stop": 263.27,
   "eff_stop": 263.27,
   "peak": 275.5,
-  "last": 275.5,
-  "ret": 17.23,
-  "days": 9,
+  "last": 272.0,
+  "ret": 15.74,
+  "days": 10,
   "status": "active",
   "score": 74,
   "risk": 4.63,
-  "ma20": 242.33
+  "ma20": 239.83
  },
  "4916.TW": {
   "code": "4916",
@@ -7838,13 +7834,13 @@
   "trail_stop": 393.05,
   "eff_stop": 393.05,
   "peak": 446.0,
-  "last": 446.0,
-  "ret": 43.41,
-  "days": 11,
+  "last": 431.5,
+  "ret": 38.75,
+  "days": 12,
   "status": "active",
   "score": 76,
   "risk": 18.75,
-  "ma20": 331.88
+  "ma20": 323.05
  },
  "5522.TW": {
   "code": "5522",
@@ -7886,11 +7882,11 @@
   "peak": 207.5,
   "last": 207.5,
   "ret": 2.98,
-  "days": 7,
+  "days": 8,
   "status": "active",
   "score": 100,
   "risk": 5.29,
-  "ma20": 191.5
+  "ma20": 189.93
  },
  "2548.TW": {
   "code": "2548",
@@ -7905,12 +7901,12 @@
   "trail_stop": 98.24,
   "eff_stop": 98.24,
   "peak": 101.0,
-  "last": 98.9,
-  "ret": 0.82,
-  "days": 6,
+  "last": 101.0,
+  "ret": 2.96,
+  "days": 7,
   "status": "active",
   "score": 89,
   "risk": 3.98,
-  "ma20": 94.89
+  "ma20": 94.7
  }
 }
