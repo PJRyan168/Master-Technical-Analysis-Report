@@ -1041,11 +1041,11 @@
   "peak": 282.5,
   "last": 279.0,
   "ret": -1.24,
-  "days": 4,
+  "days": 5,
   "status": "active",
   "score": 73,
   "risk": 4.11,
-  "ma20": 271.0
+  "ma20": 270.35
  },
  "1560.TW": {
   "code": "1560",
@@ -1310,13 +1310,13 @@
   "trail_stop": 181.47,
   "eff_stop": 181.47,
   "peak": 183.5,
-  "last": 183.5,
-  "ret": 3.97,
-  "days": 7,
+  "last": 182.5,
+  "ret": 3.4,
+  "days": 8,
   "status": "active",
   "score": 70,
   "risk": 1.39,
-  "ma20": 176.75
+  "ma20": 176.15
  },
  "2836.TW": {
   "code": "2836",
@@ -1706,12 +1706,16 @@
   "trail_stop": 98.92,
   "eff_stop": 98.92,
   "peak": 101.0,
-  "last": 100.5,
-  "ret": 2.45,
-  "days": 10,
-  "status": "active",
+  "last": 98.6,
+  "ret": 0.51,
+  "days": 11,
+  "status": "stopped",
   "score": 89,
   "risk": 3.98,
-  "ma20": 95.61
+  "ma20": 95.28,
+  "exit_date": "2026-12-17",
+  "exit": 98.6,
+  "exit_reason": "跌破移動停損(EMA8)",
+  "max_ret": 2.96
  }
 }
