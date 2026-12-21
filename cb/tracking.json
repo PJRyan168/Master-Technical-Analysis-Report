@@ -125,15 +125,16 @@
   "stop": 19.76,
   "entry_adj": 21.72,
   "peak_adj": 21.72,
-  "trail_stop": 19.76,
-  "eff_stop": 19.76,
+  "trail_stop": 20.08,
+  "eff_stop": 20.08,
   "peak": 20.45,
-  "last": 20.45,
-  "ret": 0.0,
-  "days": 0,
+  "last": 20.15,
+  "ret": -1.46,
+  "days": 1,
   "status": "active",
   "score": 73,
-  "risk": 3.36
+  "risk": 3.36,
+  "ma20": 19.96
  },
  "2641.TWO": {
   "code": "2641",
@@ -1036,11 +1037,11 @@
   "peak": 292.0,
   "last": 292.0,
   "ret": 3.36,
-  "days": 7,
+  "days": 8,
   "status": "active",
   "score": 73,
   "risk": 4.11,
-  "ma20": 276.48
+  "ma20": 274.53
  },
  "1560.TW": {
   "code": "1560",
@@ -1305,13 +1306,13 @@
   "trail_stop": 183.28,
   "eff_stop": 183.28,
   "peak": 187.0,
-  "last": 187.0,
-  "ret": 5.95,
-  "days": 10,
+  "last": 183.5,
+  "ret": 3.97,
+  "days": 11,
   "status": "active",
   "score": 70,
   "risk": 1.39,
-  "ma20": 178.7
+  "ma20": 177.97
  },
  "2836.TW": {
   "code": "2836",
@@ -1701,13 +1702,13 @@
   "trail_stop": 102.31,
   "eff_stop": 102.31,
   "peak": 107.0,
-  "last": 107.0,
-  "ret": 0.47,
-  "days": 1,
+  "last": 106.5,
+  "ret": 0.0,
+  "days": 2,
   "status": "active",
   "score": 97,
   "risk": 4.12,
-  "ma20": 97.89
+  "ma20": 96.94
  },
  "5388.TW": {
   "code": "5388",
@@ -1722,13 +1723,13 @@
   "trail_stop": 75.95,
   "eff_stop": 75.95,
   "peak": 84.8,
-  "last": 84.8,
-  "ret": 9.98,
-  "days": 1,
+  "last": 77.1,
+  "ret": -0.0,
+  "days": 2,
   "status": "active",
   "score": 73,
   "risk": 5.36,
-  "ma20": 71.15
+  "ma20": 70.28
  },
  "9939.TW": {
   "code": "9939",
@@ -1743,11 +1744,12 @@
   "trail_stop": 129.64,
   "eff_stop": 129.64,
   "peak": 135.0,
-  "last": 135.0,
-  "ret": 0.0,
-  "days": 0,
+  "last": 131.5,
+  "ret": -2.59,
+  "days": 1,
   "status": "active",
   "score": 97,
-  "risk": 3.97
+  "risk": 3.97,
+  "ma20": 121.9
  }
 }
